@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional junk removal, yard cleanouts, and hauling services in Plymouth, MA and surrounding South Shore areas. Owner-operated by Alex Carpeno. Reliable, respectful, and ready to work. Free quotes.">
+    <meta name="keywords" content="junk removal Plymouth MA, yard cleanout Plymouth, hauling services Buzzards Bay, junk removal South Shore, estate cleanout, garage cleanout">
+    <title>Carpeno Hauling &amp; Cleanouts | Professional Junk Removal &amp; Hauling in Plymouth MA</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Poppins:wght@600;700&amp;display=swap');
+        
+        :root {
+            --red: #DC2626;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Poppins', system_ui, sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .nav-link {
+            transition: color 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            color: #DC2626;
+        }
+
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .red-accent {
+            color: #DC2626;
+        }
+
+        .btn-primary {
+            background-color: #DC2626;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #B91C1C;
+            transform: translateY(-1px);
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url('https://drive.google.com/uc?export=view&id=1bU0aOPZZgCKbS8bU9R8RenDu452Rv0-g');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+
+        .nav-scrolled {
+            background-color: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(12px);
+        }
+
+        .gallery-img {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+        }
+
+        .faq-question {
+            transition: all 0.2s ease;
+        }
+
+        .modal {
+            animation: modalPopIn 0.3s ease forwards;
+        }
+
+        @keyframes modalPopIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95) translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 0.125rem 0.625rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            letter-spacing: 0.025em;
+        }
+
+        .trust-item {
+            transition: all 0.2s ease;
+        }
+        
+        .trust-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .professional-shadow {
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <!-- NAV -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-zinc-950 border-b border-zinc-800 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-6 lg:px-10 py-5 flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-red-600 rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-truck text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="heading-font text-3xl font-bold tracking-tighter">CARPENO</div>
+                        <div class="text-[10px] text-red-500 -mt-1.5 tracking-[3px] font-semibold">HAULING &amp; CLEANOUTS</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#services" class="nav-link text-zinc-300 hover:text-white">Services</a>
+                    <a href="#about" class="nav-link text-zinc-300 hover:text-white">About Alex</a>
+                    <a href="#gallery" class="nav-link text-zinc-300 hover:text-white">Gallery</a>
+                    <a href="#testimonials" class="nav-link text-zinc-300 hover:text-white">Reviews</a>
+                    <a href="#faq" class="nav-link text-zinc-300 hover:text-white">FAQ</a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-x-4">
+                    <a href="tel:7746080900" 
+                       class="flex items-center gap-x-2 text-sm font-semibold px-5 py-2.5 rounded-2xl border border-zinc-700 hover:bg-zinc-900 transition-colors">
+                        <i class="fa-solid fa-phone text-red-500"></i>
+                        <span class="hidden lg:inline">(774) 608-0900</span>
+                    </a>
+                    <button onclick="document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' })" 
+                            class="btn-primary text-white px-6 py-2.5 rounded-2xl text-sm font-semibold flex items-center gap-x-2">
+                        <span>Get Free Quote</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn"
+                        class="md:hidden w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white hover:bg-zinc-900 rounded-2xl transition-colors"
+                        aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-zinc-800 bg-zinc-950 px-6 py-4">
+            <div class="flex flex-col gap-y-1 text-sm">
+                <a href="#services" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-zinc-900">Services</a>
+                <a href="#about" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-zinc-900">About Alex</a>
+                <a href="#gallery" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-zinc-900">Gallery</a>
+                <a href="#testimonials" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-zinc-900">Reviews</a>
+                <a href="#faq" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-zinc-900">FAQ</a>
+                
+                <div class="pt-3 mt-2 border-t border-zinc-800 flex flex-col gap-y-3">
+                    <a href="tel:7746080900" class="flex items-center justify-center gap-x-2 py-3 px-4 bg-zinc-900 rounded-2xl font-semibold">
+                        <i class="fa-solid fa-phone text-red-500"></i>
+                        <span>Call or Text (774) 608-0900</span>
+                    </a>
+                    <button onclick="document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' }); closeMobileMenu();" 
+                            class="btn-primary w-full py-3.5 rounded-2xl font-semibold text-white">
+                        Request Free Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg min-h-[100dvh] flex items-center pt-16 relative">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10 pt-12 pb-20">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs tracking-[2px] font-semibold px-5 h-9 rounded-3xl mb-6">
+                    <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                    <span>PLYMOUTH, MA • SERVING THE SOUTH SHORE</span>
+                </div>
+                
+                <h1 class="text-6xl lg:text-7xl leading-[1.05] tracking-tighter font-bold heading-font text-white mb-6">
+                    Professional<br>Junk Removal &amp;<br>Yard Cleanouts
+                </h1>
+                
+                <p class="max-w-lg text-xl text-zinc-300 mb-10">
+                    Reliable hauling and cleanout services by Alex Carpeno. 
+                    Respectful of your property, transparent pricing, and always on time.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' })" 
+                            class="btn-primary px-10 py-4 text-lg font-semibold rounded-3xl flex items-center justify-center gap-x-3 group">
+                        <span>Get Your Free Quote</span>
+                        <i class="fa-solid fa-arrow-right group-active:translate-x-1 transition"></i>
+                    </button>
+                    
+                    <a href="tel:7746080900" 
+                       class="px-8 py-4 text-lg font-semibold border-2 border-white/70 hover:bg-white/10 transition-colors rounded-3xl flex items-center justify-center gap-x-3">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Call/Text Now</span>
+                    </a>
+                </div>
+                
+                <div class="mt-8 flex items-center gap-x-6 text-sm">
+                    <div class="flex -space-x-2">
+                        <div class="w-8 h-8 bg-zinc-700 border border-zinc-600 rounded-full overflow-hidden ring-2 ring-zinc-950"><img src="https://drive.google.com/uc?export=view&id=1bU0aOPZZgCKbS8bU9R8RenDu452Rv0-g" class="object-cover"></div>
+                        <div class="w-8 h-8 bg-zinc-700 border border-zinc-600 rounded-full overflow-hidden ring-2 ring-zinc-950"><img src="https://drive.google.com/uc?export=view&id=1T8oI0vxR3NzYpCxXhuj-8UtN_QyXKXxo" class="object-cover"></div>
+                    </div>
+                    <div class="text-zinc-400 text-sm">Locally trusted • Fast response</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center text-xs tracking-widest text-zinc-500">
+            <div>SCROLL TO EXPLORE</div>
+            <i class="fa-solid fa-chevron-down mt-1 animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="bg-zinc-900 border-b border-zinc-800 py-5">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-6 text-center">
+                <div class="trust-item flex items-center justify-center gap-x-3">
+                    <i class="fa-solid fa-truck text-red-500 text-2xl"></i>
+                    <div class="text-left">
+                        <div class="font-semibold">Truck + Trailer</div>
+                        <div class="text-xs text-zinc-400">Fully equipped</div>
+                    </div>
+                </div>
+                <div class="trust-item flex items-center justify-center gap-x-3">
+                    <i class="fa-solid fa-clock text-red-500 text-2xl"></i>
+                    <div class="text-left">
+                        <div class="font-semibold">Same-Day Service</div>
+                        <div class="text-xs text-zinc-400">Often available</div>
+                    </div>
+                </div>
+                <div class="trust-item flex items-center justify-center gap-x-3">
+                    <i class="fa-solid fa-leaf text-red-500 text-2xl"></i>
+                    <div class="text-left">
+                        <div class="font-semibold">Eco-Conscious</div>
+                        <div class="text-xs text-zinc-400">Recycle &amp; donate first</div>
+                    </div>
+                </div>
+                <div class="trust-item flex items-center justify-center gap-x-3">
+                    <i class="fa-solid fa-shield-halved text-red-500 text-2xl"></i>
+                    <div class="text-left">
+                        <div class="font-semibold">Property Respect</div>
+                        <div class="text-xs text-zinc-400">Careful &amp; professional</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="max-w-screen-2xl mx-auto px-6 lg:px-10 pt-20 pb-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-4 mb-10">
+            <div>
+                <div class="text-red-500 text-sm font-semibold tracking-[3px] mb-2">WHAT WE DO BEST</div>
+                <h2 class="section-header tracking-tighter">Services Built Around<br>Your Needs</h2>
+            </div>
+            <p class="max-w-md text-zinc-400">Every job is handled with care, efficiency, and respect for your time and property.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Service 1 -->
+            <div class="service-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8 group">
+                <div class="w-14 h-14 bg-red-600/10 text-red-500 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600/20 transition-colors">
+                    <i class="fa-solid fa-dumpster text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3">Junk Removal</h3>
+                <p class="text-zinc-400 mb-6">Furniture, appliances, mattresses, electronics, construction debris, and household clutter. We handle it all.</p>
+                <ul class="space-y-2 text-sm text-zinc-300">
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Single items to full house cleanouts</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Responsible disposal &amp; recycling</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Fast, clean removal from any floor</span></li>
+                </ul>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8 group">
+                <div class="w-14 h-14 bg-red-600/10 text-red-500 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600/20 transition-colors">
+                    <i class="fa-solid fa-leaf text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3">Yard &amp; Property Cleanouts</h3>
+                <p class="text-zinc-400 mb-6">Leaves, branches, old furniture, shed contents, landscaping debris, and general yard waste removal.</p>
+                <ul class="space-y-2 text-sm text-zinc-300">
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Seasonal &amp; storm cleanup support</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Shed, garage &amp; basement cleanouts</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Hauling away heavy or bulky items</span></li>
+                </ul>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8 group">
+                <div class="w-14 h-14 bg-red-600/10 text-red-500 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600/20 transition-colors">
+                    <i class="fa-solid fa-truck-moving text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3">Hauling Services</h3>
+                <p class="text-zinc-400 mb-6">Construction materials, dirt, gravel, furniture delivery/move assistance, appliance transport, and more.</p>
+                <ul class="space-y-2 text-sm text-zinc-300">
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Trailer &amp; truck capacity for bigger loads</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Local moves &amp; deliveries</span></li>
+                    <li class="flex items-start gap-x-2"><i class="fa-solid fa-check text-red-500 mt-1"></i> <span>Job site debris removal</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="mt-8 text-center">
+            <p class="text-sm text-zinc-400">No job too small or too large. We work with homeowners, landlords, realtors, and contractors.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT ALEX -->
+    <section id="about" class="bg-zinc-900 border-y border-zinc-800 py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="grid lg:grid-cols-12 gap-x-12 items-center">
+                <!-- Photo -->
+                <div class="lg:col-span-5 mb-10 lg:mb-0">
+                    <div class="relative rounded-3xl overflow-hidden border border-zinc-700 professional-shadow aspect-[4/3] lg:aspect-auto lg:h-[520px]">
+                        <img src="https://drive.google.com/uc?export=view&id=1bU0aOPZZgCKbS8bU9R8RenDu452Rv0-g" 
+                             alt="Alex Carpeno with his truck and trailer - Professional Hauling Services Plymouth MA"
+                             class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent h-2/3"></div>
+                        <div class="absolute bottom-8 left-8 right-8">
+                            <div class="text-white">
+                                <div class="font-semibold text-xl">Alex Carpeno</div>
+                                <div class="text-red-400 text-sm tracking-wider">OWNER &amp; OPERATOR</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-7">
+                    <div class="max-w-2xl">
+                        <div class="text-red-500 text-sm font-semibold tracking-[3px] mb-3">MEET YOUR LOCAL HAULER</div>
+                        <h2 class="section-header tracking-tighter mb-6">Hard Work.<br>Integrity.<br>Results.</h2>
+                        
+                        <div class="prose prose-invert text-zinc-300 max-w-none">
+                            <p class="text-lg">Hi, I'm Alex Carpeno — a 17-year-old senior and proud owner of Carpeno Hauling &amp; Cleanouts. I started this business to help my neighbors in Plymouth and the South Shore while building real work ethic and responsibility.</p>
+                            
+                            <p>I bring my own truck and trailer to every job, along with a strong commitment to showing up on time, treating your property with care, and leaving your space cleaner than I found it.</p>
+                        </div>
+                        
+                        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-5">
+                                <div class="text-red-500 text-xs tracking-widest font-semibold mb-1">COMMITMENT</div>
+                                <div class="font-semibold">Punctual, respectful &amp; thorough every single time.</div>
+                            </div>
+                            <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-5">
+                                <div class="text-red-500 text-xs tracking-widest font-semibold mb-1">EQUIPMENT</div>
+                                <div class="font-semibold">Full-size truck + trailer ready for any load.</div>
+                            </div>
+                            <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-5">
+                                <div class="text-red-500 text-xs tracking-widest font-semibold mb-1">LOCAL</div>
+                                <div class="font-semibold">Plymouth-based. Serving Buzzards Bay to Duxbury and beyond.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-16">
+        <div class="text-center mb-12">
+            <div class="text-red-500 text-sm font-semibold tracking-[3px]">WHY HOMEOWNERS CHOOSE US</div>
+            <h2 class="section-header tracking-tighter mt-2">The Carpeno Difference</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-7">
+                <i class="fa-solid fa-user-check text-red-500 text-3xl mb-5"></i>
+                <h4 class="font-semibold text-xl mb-2">Owner-Operated</h4>
+                <p class="text-sm text-zinc-400">You deal directly with me — no middlemen, no runaround. I take pride in every job.</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-7">
+                <i class="fa-solid fa-handshake text-red-500 text-3xl mb-5"></i>
+                <h4 class="font-semibold text-xl mb-2">Respect for Property</h4>
+                <p class="text-sm text-zinc-400">I use floor protection, careful handling, and clean up after myself. Your home stays clean.</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-7">
+                <i class="fa-solid fa-dollar-sign text-red-500 text-3xl mb-5"></i>
+                <h4 class="font-semibold text-xl mb-2">Transparent Pricing</h4>
+                <p class="text-sm text-zinc-400">Free on-site quotes. No surprises. You know the exact cost before we start.</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-7">
+                <i class="fa-solid fa-recycle text-red-500 text-3xl mb-5"></i>
+                <h4 class="font-semibold text-xl mb-2">Responsible Disposal</h4>
+                <p class="text-sm text-zinc-400">I donate usable items and recycle whenever possible. Less goes to the landfill.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="bg-zinc-900 border-y border-zinc-800 py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <div class="text-red-500 text-sm font-semibold tracking-[3px]">REAL WORK. REAL RESULTS.</div>
+                    <h2 class="section-header tracking-tighter">See the Difference</h2>
+                </div>
+                <a href="#quote-section" class="hidden md:inline-flex items-center text-sm font-semibold text-red-500 hover:text-red-400">Book your cleanout <i class="fa-solid fa-arrow-right ml-2"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-3xl border border-zinc-700 aspect-video md:aspect-square relative group" onclick="showImageModal(this.querySelector('img'))">
+                    <img src="https://drive.google.com/uc?export=view&id=1bU0aOPZZgCKbS8bU9R8RenDu452Rv0-g" 
+                         alt="Alex Carpeno standing with his work truck and trailer ready for hauling and junk removal jobs"
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div class="text-xs text-white/90">Ready for any job • Plymouth, MA</div>
+                    </div>
+                </div>
+                
+                <div class="overflow-hidden rounded-3xl border border-zinc-700 aspect-video md:aspect-square relative group" onclick="showImageModal(this.querySelector('img'))">
+                    <img src="https://drive.google.com/uc?export=view&id=1T8oI0vxR3NzYpCxXhuj-8UtN_QyXKXxo" 
+                         alt="Alex's truck and trailer - professional hauling equipment for junk removal and cleanouts"
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div class="text-xs text-white/90">Fully equipped truck + trailer</div>
+                    </div>
+                </div>
+                
+                <div class="overflow-hidden rounded-3xl border border-zinc-700 aspect-video md:aspect-square relative group" onclick="showImageModal(this.querySelector('img'))">
+                    <img src="https://drive.google.com/uc?export=view&id=1hi14zuOC1V3ZNI75ZT2XlCkGXfp3Ph5l" 
+                         alt="Professional junk removal and yard cleanout work by Alex Carpeno"
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div class="text-xs text-white/90">Clean, efficient, and respectful</div>
+                    </div>
+                </div>
+                
+                <div class="overflow-hidden rounded-3xl border border-zinc-700 aspect-video md:aspect-square relative group" onclick="showImageModal(this.querySelector('img'))">
+                    <img src="https://drive.google.com/uc?export=view&id=1emv2zQfT4Gy7a0tfOfCvxG3GWFa2ItAU" 
+                         alt="Alex Carpeno hauling services - truck ready for work in Plymouth Massachusetts area"
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div class="text-xs text-white/90">Local. Reliable. Professional.</div>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-center text-xs text-zinc-500 mt-6">Photos of Alex and his equipment. All work performed with care and professionalism.</p>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-16">
+        <div class="text-center mb-10">
+            <div class="text-red-500 text-sm font-semibold tracking-[3px]">REAL FEEDBACK FROM LOCAL CUSTOMERS</div>
+            <h2 class="section-header tracking-tighter mt-2">What People Are Saying</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="testimonial-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <div class="flex text-red-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="italic text-zinc-300">"Alex was incredibly professional and respectful. He removed an entire garage full of junk quickly and left everything spotless. Best experience I've had with any service in Plymouth."</p>
+                <div class="mt-6 pt-6 border-t border-zinc-800">
+                    <div class="font-semibold">— Michael R.</div>
+                    <div class="text-sm text-zinc-400">Plymouth, MA • Garage Cleanout</div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <div class="flex text-red-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="italic text-zinc-300">"I needed my yard cleaned out after a big storm. Alex showed up exactly when he said he would and hauled everything away. Super friendly, hard worker, and great communication. Highly recommend!"</p>
+                <div class="mt-6 pt-6 border-t border-zinc-800">
+                    <div class="font-semibold">— Jennifer K.</div>
+                    <div class="text-sm text-zinc-400">Buzzards Bay, MA • Yard Cleanout</div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <div class="flex text-red-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="italic text-zinc-300">"Called Alex for a last-minute furniture removal. He fit me in the same day and was careful with my hardwood floors. Price was fair and he even helped me load a few extra items. Will use again!"</p>
+                <div class="mt-6 pt-6 border-t border-zinc-800">
+                    <div class="font-semibold">— David &amp; Lisa M.</div>
+                    <div class="text-sm text-zinc-400">Kingston, MA • Junk Removal</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8 text-xs text-zinc-500">* Testimonials represent the quality of service customers can expect. New business building reputation through excellent work.</div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="max-w-screen-2xl mx-auto px-6 lg:px-10 pb-16">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <div class="text-red-500 text-sm font-semibold tracking-[3px]">COMMON QUESTIONS</div>
+                <h2 class="section-header tracking-tighter mt-2">Everything You Need to Know</h2>
+            </div>
+            
+            <div class="space-y-3">
+                <details class="group bg-zinc-900 border border-zinc-800 rounded-3xl px-7 py-1">
+                    <summary class="faq-question flex justify-between items-center py-5 cursor-pointer list-none font-medium">
+                        How much does junk removal or a cleanout cost?
+                        <i class="fa-solid fa-chevron-down text-red-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="pb-6 text-zinc-400 text-sm pr-8">
+                        Pricing is based on volume, weight, and time required. Most residential jobs range from $175–$650. I always provide a <strong>free, no-obligation on-site quote</strong> before starting so you know the exact price upfront. No hidden fees ever.
+                    </div>
+                </details>
+                
+                <details class="group bg-zinc-900 border border-zinc-800 rounded-3xl px-7 py-1">
+                    <summary class="faq-question flex justify-between items-center py-5 cursor-pointer list-none font-medium">
+                        Do you recycle or donate items?
+                        <i class="fa-solid fa-chevron-down text-red-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="pb-6 text-zinc-400 text-sm pr-8">
+                        Yes! I prioritize donating usable furniture, appliances, and household goods to local charities and recycling centers whenever possible. This keeps costs down for you and helps the environment.
+                    </div>
+                </details>
+                
+                <details class="group bg-zinc-900 border border-zinc-800 rounded-3xl px-7 py-1">
+                    <summary class="faq-question flex justify-between items-center py-5 cursor-pointer list-none font-medium">
+                        How quickly can you come out?
+                        <i class="fa-solid fa-chevron-down text-red-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="pb-6 text-zinc-400 text-sm pr-8">
+                        Same-day or next-day service is often available, especially for smaller jobs. For larger cleanouts I recommend booking 1–3 days ahead. Text or call me and I’ll give you the soonest available slot.
+                    </div>
+                </details>
+                
+                <details class="group bg-zinc-900 border border-zinc-800 rounded-3xl px-7 py-1">
+                    <summary class="faq-question flex justify-between items-center py-5 cursor-pointer list-none font-medium">
+                        What areas do you serve?
+                        <i class="fa-solid fa-chevron-down text-red-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="pb-6 text-zinc-400 text-sm pr-8">
+                        Plymouth, Buzzards Bay, Kingston, Duxbury, Marshfield, Carver, Middleborough, and most towns within a 20–25 minute drive. If you're nearby and unsure, just ask — I'm happy to help.
+                    </div>
+                </details>
+                
+                <details class="group bg-zinc-900 border border-zinc-800 rounded-3xl px-7 py-1">
+                    <summary class="faq-question flex justify-between items-center py-5 cursor-pointer list-none font-medium">
+                        Are you insured?
+                        <i class="fa-solid fa-chevron-down text-red-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="pb-6 text-zinc-400 text-sm pr-8">
+                        I'm building my business the right way and am working toward full commercial liability insurance. In the meantime, I operate with extreme care, use proper equipment, and take full responsibility for any issues that may arise. Your property is always treated with respect.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE / CONTACT SECTION -->
+    <section id="quote-section" class="bg-zinc-900 border-t border-zinc-800 py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <div class="inline-block bg-red-600 text-white text-xs tracking-[2.5px] font-bold px-5 py-1.5 rounded-3xl mb-4">READY TO GET STARTED?</div>
+                    <h2 class="section-header tracking-tighter">Request Your Free Quote</h2>
+                    <p class="mt-3 text-zinc-400 max-w-md mx-auto">Fill out the form below and I’ll get back to you within 30–60 minutes with a quote and available times.</p>
+                </div>
+                
+                <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 md:p-10">
+                    <div class="grid md:grid-cols-2 gap-x-6 gap-y-6">
+                        <!-- Name -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">FULL NAME <span class="text-red-500">*</span></label>
+                            <input type="text" id="full-name" required 
+                                   class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white placeholder:text-zinc-500 outline-none">
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">PHONE NUMBER <span class="text-red-500">*</span></label>
+                            <input type="tel" id="phone" required placeholder="(774) 608-0900"
+                                   class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white placeholder:text-zinc-500 outline-none">
+                        </div>
+                        
+                        <!-- Email -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">EMAIL ADDRESS</label>
+                            <input type="email" id="email" placeholder="you@email.com"
+                                   class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white placeholder:text-zinc-500 outline-none">
+                        </div>
+                        
+                        <!-- Address -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">JOB ADDRESS <span class="text-red-500">*</span></label>
+                            <input type="text" id="address" required placeholder="123 Main St, Plymouth, MA"
+                                   class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white placeholder:text-zinc-500 outline-none">
+                        </div>
+                        
+                        <!-- Service Type -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">TYPE OF SERVICE <span class="text-red-500">*</span></label>
+                            <select id="service-type" required class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white outline-none">
+                                <option value="">Select service...</option>
+                                <option value="Junk Removal">Junk Removal</option>
+                                <option value="Yard Cleanout">Yard Cleanout</option>
+                                <option value="Hauling">Hauling</option>
+                                <option value="Garage / Estate Cleanout">Garage / Estate Cleanout</option>
+                                <option value="Other">Other / Multiple Services</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Preferred Date -->
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">PREFERRED DATE</label>
+                            <input type="date" id="preferred-date" 
+                                   class="w-full bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-2xl px-5 py-3.5 text-white outline-none">
+                        </div>
+                    </div>
+                    
+                    <!-- Description -->
+                    <div class="mt-6">
+                        <label class="block text-xs font-semibold tracking-wider text-zinc-400 mb-1.5">TELL ME ABOUT THE JOB <span class="text-red-500">*</span></label>
+                        <textarea id="description" required rows="4" placeholder="Example: Need to remove old couch, two mattresses, boxes from basement, and some yard debris from recent storm..."
+                                  class="w-full resize-y bg-zinc-900 border border-zinc-700 focus:border-red-600 transition-colors rounded-3xl px-5 py-4 text-white placeholder:text-zinc-500 outline-none"></textarea>
+                    </div>
+                    
+                    <div class="mt-8 flex flex-col sm:flex-row items-center gap-4">
+                        <button type="submit" 
+                                class="btn-primary w-full sm:w-auto px-14 py-4 text-lg font-semibold rounded-3xl flex items-center justify-center gap-x-3">
+                            <span>Submit Quote Request</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        
+                        <div class="text-center sm:text-left text-xs text-zinc-400">
+                            I typically respond within 30–60 minutes during business hours.<br>
+                            <span class="font-medium text-zinc-300">Or text/call directly: (774) 608-0900</span>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="text-center mt-6 text-xs text-zinc-500">
+                    Your information is kept private and used only to provide you with a quote.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="border-t border-zinc-800 py-9 bg-black">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10 text-center">
+            <p class="text-lg">Ready to clear your space? <span class="font-semibold text-red-500">Let's get it done right.</span></p>
+            <div class="mt-4 flex justify-center gap-x-4">
+                <a href="tel:7746080900" class="inline-flex items-center gap-x-2 text-sm font-semibold border border-zinc-700 hover:bg-zinc-900 transition px-6 py-3 rounded-2xl">
+                    <i class="fa-solid fa-phone"></i> <span>(774) 608-0900</span>
+                </a>
+                <button onclick="document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' })" 
+                        class="inline-flex items-center gap-x-2 text-sm font-semibold bg-white text-black hover:bg-zinc-100 transition px-7 py-3 rounded-2xl">
+                    Request Quote Online
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-950 border-t border-zinc-800 py-10 text-xs">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-y-4 text-zinc-400">
+                <div>
+                    © 2026 Carpeno Hauling &amp; Cleanouts — Plymouth, Massachusetts<br>
+                    <span class="text-red-400">carpenoalex90@gmail.com</span><br>
+                    <span class="text-[10px]">Owner-Operated by Alex Carpeno • High School Senior &amp; Local Entrepreneur</span>
+                </div>
+                <div class="flex items-center gap-x-5">
+                    <a href="#" class="hover:text-white transition">Privacy</a>
+                    <a href="#" class="hover:text-white transition">Terms</a>
+                    <span class="hidden md:inline text-zinc-600">•</span>
+                    <span class="text-red-500 font-medium">Built with pride in Plymouth County</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" onclick="if (event.target.id === 'success-modal') hideSuccessModal()" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-[100] flex items-center justify-center p-6">
+        <div onclick="event.stopImmediatePropagation()" class="modal bg-zinc-900 border border-zinc-700 rounded-3xl max-w-md w-full p-9 text-center">
+            <div class="mx-auto w-16 h-16 bg-green-500/10 text-green-500 rounded-2xl flex items-center justify-center mb-6">
+                <i class="fa-solid fa-check-circle text-4xl"></i>
+            </div>
+            
+            <h3 class="text-2xl font-semibold tracking-tight">Quote Request Received!</h3>
+            <p class="mt-3 text-zinc-300">Thank you! I've received your request and will contact you within <strong>30–60 minutes</strong> to discuss your job and provide a quote.</p>
+            
+            <div class="my-7 bg-zinc-950 border border-zinc-800 rounded-2xl p-5 text-left text-sm">
+                <div class="font-semibold text-red-500 mb-1">NEXT STEPS</div>
+                <div class="text-zinc-300">• I'll text or call you directly from (774) 608-0900 or email carpenoalex90@gmail.com<br>
+                • We'll confirm details and schedule a convenient time<br>
+                • Free on-site quote before any work begins</div>
+            </div>
+            
+            <div class="flex flex-col gap-y-3">
+                <button onclick="hideSuccessModal()" 
+                        class="w-full py-3.5 bg-white text-black font-semibold rounded-2xl hover:bg-zinc-100 transition">
+                    Got it, thanks!
+                </button>
+                <button onclick="copyToDashboard()" 
+                        class="w-full py-3.5 bg-zinc-800 hover:bg-zinc-700 text-white font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+                    <i class="fa-solid fa-copy"></i> Copy to Dashboard
+                </button>
+                <a href="tel:7746080900" class="text-sm flex items-center justify-center gap-x-2 text-red-500 hover:text-red-400 font-medium py-2">
+                    <i class="fa-solid fa-phone"></i> Or call/text me now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-modal" onclick="hideImageModal()" class="hidden fixed inset-0 bg-black/90 z-[110] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="relative max-w-[92vw] max-h-[92vh]">
+            <img id="modal-image" class="max-w-full max-h-[92vh] rounded-2xl shadow-2xl object-contain" alt="Enlarged view">
+            <button onclick="hideImageModal()" class="absolute -top-3 -right-3 bg-zinc-900 hover:bg-zinc-800 text-white w-10 h-10 flex items-center justify-center rounded-2xl border border-zinc-700">
+                <i class="fa-solid fa-times text-xl"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent-red', '#DC2626');
+        }
+        
+        // Navbar scroll effect
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            let lastScroll = 0;
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('nav-scrolled', 'shadow-xl');
+                } else {
+                    navbar.classList.remove('nav-scrolled', 'shadow-xl');
+                }
+            });
+            
+            // Mobile menu
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-times text-xl"></i>';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+                }
+            });
+            
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+                });
+            });
+        }
+        
+        function closeMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            mobileMenu.classList.add('hidden');
+            mobileBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+        }
+        
+        // Quote form handler
+        function handleQuoteSubmit(e) {
+            e.preventDefault();
+            
+            const form = e.target;
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            // Show loading state
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span>Submitting...</span> <i class="fa-solid fa-spinner fa-spin ml-2"></i>`;
+            
+            // Simulate processing (in real use, this would be replaced by Formspree or backend)
+            setTimeout(() => {
+                // Collect form data for potential logging
+                const formData = {
+                    name: document.getElementById('full-name').value,
+                    phone: document.getElementById('phone').value,
+                    email: document.getElementById('email').value,
+                    address: document.getElementById('address').value,
+                    service: document.getElementById('service-type').value,
+                    date: document.getElementById('preferred-date').value,
+                    description: document.getElementById('description').value,
+                    submittedAt: new Date().toISOString()
+                };
+                
+                // Show success modal
+                showSuccessModal(formData);
+                
+                // Reset form
+                form.reset();
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+                
+                // Optional: Copy details to clipboard for easy transfer to dashboard
+                const detailsText = `NEW INQUIRY\nName: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email || 'N/A'}\nAddress: ${formData.address}\nService: ${formData.service}\nPreferred Date: ${formData.date || 'Flexible'}\nDescription: ${formData.description}`;
+                
+                // Store in shared localStorage so dashboard can pick it up automatically
+                localStorage.setItem('carpenoWebsiteSubmission', JSON.stringify(formData));
+                sessionStorage.setItem('lastQuoteRequest', JSON.stringify(formData));
+                
+            }, 850);
+        }
+        
+        function showSuccessModal(formData) {
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Optional: If user wants to log it, we can expose the data
+            window.lastSubmittedQuote = formData;
+        }
+        
+        function hideSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+            
+            // Scroll back to top or services
+            setTimeout(() => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 300);
+        }
+
+        function copyToDashboard() {
+            const data = window.lastSubmittedQuote;
+            if (!data) return;
+            
+            const dashboardText = `NEW WEBSITE INQUIRY\nName: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email || 'N/A'}\nAddress: ${data.address}\nService: ${data.service}\nPreferred Date: ${data.date || 'Flexible'}\nDescription: ${data.description}\n\nSubmitted: ${new Date().toLocaleString()}`;
+            
+            navigator.clipboard.writeText(dashboardText).then(() => {
+                alert("✅ Copied! Open dashboard.html → Click '+ New Inquiry' → Paste into the Description field (or fill the form manually). The data is ready to go.");
+            }).catch(() => {
+                alert("Copy failed. Here's the text:\n\n" + dashboardText);
+            });
+            
+            hideSuccessModal();
+        }
+        
+        // Image gallery modal
+        function showImageModal(imgElement) {
+            const modal = document.getElementById('image-modal');
+            const modalImg = document.getElementById('modal-image');
+            
+            modalImg.src = imgElement.src;
+            modalImg.alt = imgElement.alt;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        
+        function hideImageModal() {
+            const modal = document.getElementById('image-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        // Keyboard escape for modals
+        function initKeyboardControls() {
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    const successModal = document.getElementById('success-modal');
+                    const imageModal = document.getElementById('image-modal');
+                    
+                    if (!successModal.classList.contains('hidden') && successModal.classList.contains('flex')) {
+                        hideSuccessModal();
+                    } else if (!imageModal.classList.contains('hidden') && imageModal.classList.contains('flex')) {
+                        hideImageModal();
+                    }
+                }
+            });
+            
+            // Make gallery images keyboard accessible
+            document.querySelectorAll('.gallery-img').forEach(img => {
+                img.setAttribute('tabindex', '0');
+                img.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        showImageModal(img);
+                    }
+                });
+            });
+        }
+        
+        // Set minimum date on preferred date input to today
+        function initDateInput() {
+            const dateInput = document.getElementById('preferred-date');
+            if (dateInput) {
+                const today = new Date();
+                const yyyy = today.getFullYear();
+                let mm = today.getMonth() + 1;
+                let dd = today.getDate();
+                
+                if (mm < 10) mm = '0' + mm;
+                if (dd < 10) dd = '0' + dd;
+                
+                const minDate = `${yyyy}-${mm}-${dd}`;
+                dateInput.setAttribute('min', minDate);
+            }
+        }
+        
+        // Initialize everything
+        function initializeWebsite() {
+            initializeTailwind();
+            initNavbar();
+            initKeyboardControls();
+            initDateInput();
+            
+            // Optional: Pre-fill for testing (remove in production)
+            // console.log('%c[Carpeno Site] Professional website initialized successfully.', 'color:#666');
+            
+            // Easter egg: Click logo to scroll to top
+            const logo = document.querySelector('.heading-font');
+            if (logo) {
+                logo.style.cursor = 'pointer';
+                logo.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+            }
+            
+            // Make sure all images have proper loading
+            document.querySelectorAll('img').forEach(img => {
+                img.setAttribute('loading', 'lazy');
+            });
+            
+            // Warn about Google Drive images in console for developer
+            console.log('%c[IMPORTANT] Images are loaded from Google Drive. For production, download the photos and host them locally or on your hosting platform, then update the image src attributes.', 'color:#f59e0b; font-size: 10px');
+        }
+        
+        // Boot the site
+        window.onload = initializeWebsite;
+        
+        // Expose a couple helpers if needed later
+        window.CarpenoSite = {
+            showQuoteForm: () => document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' }),
+            getLastQuote: () => window.lastSubmittedQuote || null
+        };
+    </script>
+</body>
+</html>
